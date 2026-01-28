@@ -1,0 +1,5 @@
+com/angga7togk/vault/commands/VaultCommand.class
+com/angga7togk/vault/menu/VaultMenu.class
+com/angga7togk/vault/Vault.class
+com/angga7togk/vault/manager/VaultManager.class
+com/angga7togk/vault/utils/ItemSerializer.class
